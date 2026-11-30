@@ -36,12 +36,15 @@
           waybar-waktusolat = pkgs.writeShellApplication {
             name = "waybar-waktusolat";
             runtimeInputs = with pkgs; [
+              bash
               waybar
               powerline-fonts
               font-awesome
               coreutils
+              jq
             ];
             text = ''
+              export PATH="${pkgs.bash}/bin:${pkgs.coreutils}/bin:${pkgs.jq}/bin:$PATH"
               export FONTCONFIG_FILE="${fontConf}"
               export WAKTUSOLAT_SCRIPT_DIR="${scriptDir}"
               exec waybar -c "${./topbar.jsonc}" -s "${./style.css}" "$@"
