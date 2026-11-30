@@ -251,6 +251,6 @@ Because flakes copy tracked files into the Nix store, always stage newly created
 
 Keep `"Fira Mono for Powerline"` first in `* { font-family: ...; }` with `FontAwesome` as fallback, `font-size: 9pt;`, and `font-weight: bold;` so glyphs and box-drawing/Powerline characters align cleanly across modules.
 
-#### 4.3.3 Script path resolution (`config-top-test2.jsonc`):
+#### 4.3.3 Script path resolution (`topbar.jsonc`):
 
 `custom/waktusolat` executes `${WAKTUSOLAT_SCRIPT_DIR:-$HOME/.config/waybar/scripts}/waktusolat.sh`. Keep `WAKTUSOLAT_SCRIPT_DIR` exported in the wrapper script inside `flake.nix` so packaged runs always use the Nix store copy of `scripts/`.
