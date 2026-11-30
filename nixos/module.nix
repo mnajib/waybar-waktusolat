@@ -25,6 +25,12 @@ in
       after = [ "graphical-session.target" ];
       wantedBy = [ "graphical-session.target" ];
 
+      # Make waybar-waktusolat.service runs automatically in Wayland sessions (KDE Plasma Wayland, Niri, River, Labwc, etc.) only,
+      # and stays cleanly inactive in X11/XOrg (XMonad, etc.).
+      unitConfig = {
+        ConditionEnvironment = "WAYLAND_DISPLAY";
+      };
+
       serviceConfig = {
         Type = "simple";
         ExecStart = "${cfg.package}/bin/waybar-waktusolat";
