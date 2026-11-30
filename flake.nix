@@ -49,5 +49,14 @@
           };
           default = waybar-waktusolat;
         };
-      });
+      })
+    // {
+
+      # Expose nixosModules
+      nixosModules = rec {
+        waybar-waktusolat = import ./nixos/module.nix { inherit self; };
+        default = waybar-waktusolat;
+      };
+
+    };
 }
