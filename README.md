@@ -68,8 +68,16 @@ In your system configuration's root `flake.nix` (for example, `nixconfig-NajibMa
     # OR
     #
     # To test your system with the local path override flags
-    #  nh os build . -- --override-input waybar-waktusolat path:/home/najib/src/waybar-waktusolat
-    #  nh os test . -- --override-input waybar-waktusolat path:/home/najib/src/waybar-waktusolat
+    #   nh os build . -- --override-input waybar-waktusolat path:/home/najib/src/waybar-waktusolat
+    #   nh os test  . -- --override-input waybar-waktusolat path:/home/najib/src/waybar-waktusolat
+    #   nh os test  . -- --override-input waybar-waktusolat path:/home/najib/src/waybar-waktusolat --option build-dir /var/cache/nix-build
+    #
+    # To get latest update from github
+    #   nix flake update waybar-waktusolat
+    #
+    # To show the service status
+    #   systemctl  --user status waybar-waktusolat.service
+    #
     #waybar-waktusolat.url = "github:mnajib/waybar-waktusolat";
 
   };
