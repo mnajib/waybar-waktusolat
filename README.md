@@ -2,6 +2,8 @@
 
 A standalone, reproducible **Waybar** status bar packaged as a **Nix Flake** to display **Waktu Solat** (prayer times) across any Wayland desktop environment, compositor, or window manager on NixOS.
 
+![Waybar Waktu Solat screenshot](./waybar-waktusolat.png)
+
 ## 1. Features
 
 - **Self-contained Nix package:** Bundles `waybar`, `topbar.jsonc`, `style.css`, and `scripts/waktusolat.sh` with an isolated Fontconfig setup.
